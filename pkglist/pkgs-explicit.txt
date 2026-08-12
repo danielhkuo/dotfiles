@@ -49,6 +49,7 @@ char-white
 chezmoi
 chwd
 claude-code
+claude-desktop
 cmake
 cpupower
 cryptsetup
