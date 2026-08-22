@@ -42,8 +42,8 @@ immutability=1
 plugin=KdeControlStation
 
 [Containments][102][Applets][121][Configuration]
-popupHeight=361
-popupWidth=327
+popupHeight=351
+popupWidth=300
 
 [Containments][102][Applets][121][Configuration][Appearance]
 animations=true
