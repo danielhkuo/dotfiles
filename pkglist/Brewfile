@@ -22,6 +22,10 @@ brew "coreutils"
 brew "cask"
 # Console Bonsai is a bonsai tree generator, written in C using ncurses
 brew "cbonsai"
+# GNU compiler collection
+brew "gcc"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
 # Manage your dotfiles across multiple diverse machines, securely
 brew "chezmoi"
 # Cloudflare Tunnel client (formerly Argo Tunnel)
@@ -30,6 +34,12 @@ brew "cloudflared"
 brew "ruby"
 # Dependency manager for Cocoa projects
 brew "cocoapods"
+# SDL2 compatibility layer that uses SDL3 behind the scenes
+brew "sdl2-compat"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Structure-from-Motion and Multi-View Stereo
+brew "colmap"
 # Dart Language SDK, including the VM, dart2js, core libraries, and more
 brew "dart-sdk"
 # Pack, ship and run any application as a lightweight container
@@ -38,18 +48,12 @@ brew "docker"
 brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
-# SDL2 compatibility layer that uses SDL3 behind the scenes
-brew "sdl2-compat"
-# Play, record, convert, and stream select audio and video codecs
-brew "ffmpeg"
 # Framework for layout and rendering of i18n text
 brew "pango"
 # Command-line outline and bitmap font editor/converter
 brew "fontforge"
 # Command-line fuzzy finder written in Go
 brew "fzf"
-# GNU compiler collection
-brew "gcc"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
@@ -102,8 +106,6 @@ brew "nginx"
 brew "ocrmypdf"
 # Development kit for the Java programming language
 brew "openjdk@17", link: true
-# Package compiler and linker metadata toolkit
-brew "pkgconf"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
 # Interpreted, interactive, object-oriented programming language
@@ -132,6 +134,8 @@ brew "vegeta"
 brew "watchman"
 # Supabase CLI
 brew "supabase/tap/supabase", trusted: true
+# Command-line tools for building and debugging Android apps
+cask "android-commandlinetools"
 # Memory training application
 cask "anki"
 # Multi-track audio editor and recorder
@@ -166,6 +170,8 @@ cask "jetbrains-toolbox"
 cask "karabiner-elements"
 # Custom Discord client
 cask "legcord"
+# Free cross-platform office suite, fresh version
+cask "libreoffice"
 # Multi-platform web browser
 cask "microsoft-edge"
 # Open-source download manager
@@ -182,6 +188,8 @@ cask "obsidian"
 cask "ollama-app"
 # Programmable solid 3D CAD modeller
 cask "openscad"
+# G-code generator for 3D printers
+cask "orcaslicer"
 # Minecraft launcher
 cask "prismlauncher"
 # Instant messaging application focusing on security
@@ -198,8 +206,12 @@ cask "tailscale-app"
 cask "telegram"
 # JDK from the Eclipse Foundation (Adoptium)
 cask "temurin@21"
+# Multi-platform VNC client and server
+cask "tigervnc"
 # To-do list
 cask "todoist-app"
+# Virtualiser for arm64 hardware
+cask "virtualbox"
 # Open-source code editor
 cask "visual-studio-code"
 # Multimedia player
