@@ -119,7 +119,6 @@ krita-plugin-gmic
 kscreen
 kwallet-pam
 kwalletmanager
-legcord
 less
 lib32-nvidia-utils
 lib32-opencl-nvidia

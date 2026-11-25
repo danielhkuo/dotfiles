@@ -1,6 +1,7 @@
 brave-origin-nightly-bin
 feishin-bin
 jdk21-graalvm-bin
+legcord
 mcreator
 surfshark-client
 topgrade-bin
