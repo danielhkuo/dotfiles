@@ -213,9 +213,11 @@ snapper
 sof-firmware
 spectacle
 sudo
+sunshine
 sysfsutils
 tailscale
 texinfo
+tmux
 ttf-bitstream-vera
 ttf-dejavu
 ttf-liberation
@@ -228,6 +230,7 @@ unzip
 upower
 usb_modeswitch
 usbutils
+uv
 vim
 virt-manager
 vlc
