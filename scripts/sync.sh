@@ -28,7 +28,7 @@ esac
 chezmoi --source "$DOTFILES_DIR" re-add
 
 # Commit and push only if something actually changed
-if git -C "$DOTFILES_DIR" diff --quiet && git -C "$DOTFILES_DIR" diff --cached --quiet; then
+if [ -z "$(git -C "$DOTFILES_DIR" status --porcelain)" ]; then
     echo "Dotfiles already up to date."
     exit 0
 fi

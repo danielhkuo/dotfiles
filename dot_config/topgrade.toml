@@ -1,7 +1,7 @@
 [misc]
 pre_sudo = true
 assume_yes = true
-disable = ["firmware", "containers"]
+disable = ["firmware", "containers", "self_update", "claude_code", "node", "pnpm"]
 cleanup = true
 notify_end = "on_failure"
 
